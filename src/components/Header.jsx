@@ -18,7 +18,7 @@ const Header = () => {
   return (
     <>
       <div
-        className="flex justify-between items-center bg-slate-500 py-5 px-10 sticky top-0 z-50
+        className="grid grid-cols-2 sm:grid-cols-4 flex justify-between items-center bg-slate-500 py-5 px-10 sticky top-0 z-50
        overflow-hidden"
       >
         <h1 className="text-5xl font-bold">News App</h1>
